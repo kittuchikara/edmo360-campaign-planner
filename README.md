@@ -597,8 +597,19 @@ The application was developed incrementally, with
 manual verification through Swagger UI and Streamlit,
 followed by automated backend testing.
 
+## Live Demo
+
+- Live Application: https://respectful-spontaneity-production-e5a45430.up.railway.app/
+- Backend API Documentation: https://edmo360-campaign-planner-production.up.railway.app/docs
+
 ## Deployment
 
-The application has been validated locally.
+The application is deployed on Railway using three services:
 
-The deployed prototype URL will be added after deployment.
+- Streamlit frontend
+- FastAPI backend
+- Persistent MySQL database
+
+The deployed application supports the complete campaign
+planning workflow, authentication, human approval,
+policy validation and simulated launch.
